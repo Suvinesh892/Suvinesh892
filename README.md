@@ -7,7 +7,7 @@
 
 During my studies, I honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I also gained experience Via relavant **Projects and certifications**, data management, and statistical analysis, which I believe will be valuable assets in my role as a data Analyst.
 
-📄[My Resume](https://drive.google.com/file/d/11WT2qrQPkXE4dklNmz62mhX11Fbpn_bu/view?usp=drive_link)
+📄[My Resume](https://drive.google.com/file/d/1ADMzFBYxtnNDeWluKtahlKqkHLr0BLN2/view?usp=drive_link)
 
 
 This repository serves to showcase my skills and as a platform to share my projects, and a way to track my progress in Data Analytics related topics.
@@ -116,7 +116,7 @@ I believe that the best way to showcase skills is by doing and sharing your job 
 
 ## Contact
 
-📄[Get Resume](https://drive.google.com/file/d/11WT2qrQPkXE4dklNmz62mhX11Fbpn_bu/view?usp=drive_link)  
+📄[Get Resume](https://drive.google.com/file/d/1ADMzFBYxtnNDeWluKtahlKqkHLr0BLN2/view?usp=drive_link)  
 
 ℹ️[LinkedIn](https://www.linkedin.com/in/suvinesh5)          
     
