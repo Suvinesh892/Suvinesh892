@@ -7,16 +7,15 @@ Nice to meet you! I graduated from [Bharathiar University](https://b-u.ac.in/) i
 
 <div align="center">
 
-<img width="48" height="48" alt="Python" src="assets/Python.svg" />
-<img width="48" height="48" alt="MongoDB" src="assets/MongoDB.svg" />
-<img width="48" height="48" alt="MySQL" src="assets/MySQL.svg" />
-<img width="48" height="48" alt="Anaconda" src="assets/Anaconda.svg" />
-<img width="48" height="48" alt="R" src="assets/R.svg" />
+<img width="256" height="256" alt="Github-Dark" src="https://github.com/user-attachments/assets/008e901d-2da1-48f1-8cde-c14d3ff2746c" />
+<img width="256" height="256" alt="VSCode-Dark" src="https://github.com/user-attachments/assets/edb63e5b-0ac7-49bc-99cf-ddc161a6a247" /><img width="256" height="256" alt="Git" src="https://github.com/user-attachments/assets/bb022886-3bfa-4e7d-a3ea-dbf65beeddb9" />
+<img width="256" height="256" alt="Anaconda-Dark" src="https://github.com/user-attachments/assets/698edb48-fb5a-4fac-806c-5656ea3246fb" />
+<img width="1200" height="1600" alt="Power-BI" src="https://github.com/user-attachments/assets/805c9b19-66b7-4106-bab6-5d716b0720ca" />
+<img width="256" height="256" alt="MongoDB" src="https://github.com/user-attachments/assets/a5e330db-eee3-434c-b492-f8195c091f1a" />
+<img width="256" height="256" alt="MySQL-Dark" src="https://github.com/user-attachments/assets/1d3d9934-c658-41d4-8ce5-0425ceffd96b" />
+<img width="256" height="256" alt="Python-Dark" src="https://github.com/user-attachments/assets/035f74b6-a9bf-49d3-a63e-46c6474eb5a5" />
+<img width="256" height="256" alt="R-Dark" src="https://github.com/user-attachments/assets/22f0b717-e791-44be-8df7-f1e767dc40ab" />
 
-<img width="48" height="48" alt="Git" src="assets/Git.svg" />
-<img width="48" height="48" alt="GitHub" src="assets/GitHub.svg" />
-<img width="48" height="48" alt="VS Code" src="assets/VSCode.svg" />
-<img height="48" alt="Power BI" src="assets/PowerBI.svg" />
 
 </div>
 
