@@ -39,7 +39,7 @@ During my studies, I honed my ability to work with complex data and developed a 
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Data+is+just+a+story+waiting+to+be+told&descSize=20&descAlign=50&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=100&color=gradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Data+is+just+a+story+waiting+to+be+told&descSize=20&descAlign=50&descAlignY=60" width="100%"/>
 
 
 </div>
