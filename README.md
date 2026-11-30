@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=38&color=gradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Business+Intelligence+Consultant+%7C+BI+Analyst&descSize=10&descAlign=50&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=blur&height=50&color=gradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Business+Intelligence+Consultant+%7C+BI+Analyst+&descSize=10&descAlign=50&descAlignY=60" width="100%"/>
 
 # 👋 Hello there! I'm Suvinesh
 [![Linkedin Badge](https://img.shields.io/badge/-@Suvinesh-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/suvinesh5/)](https://www.linkedin.com/in/suvinesh5/)[![Email Badge](https://img.shields.io/badge/-Email-4B5563?style=flat-square&logo=Gmail&logoColor=white)](mailto:msuvinesh7@gmail.com)
