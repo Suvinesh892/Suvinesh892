@@ -1,7 +1,7 @@
 # 👋 Hello there! I'm Suvinesh
 
 
-Nice to meet you! I have a background in Business Administration and a strong interest in analytics, Business Intelligence and BI consulting. I have industry experience as a Power BI Visualization Analyst [Apprentice](https://github.com/Suvinesh892/Apprenticeship-Experience-) in the product-based retail domain, where I worked on data visualization, dashboard development and standardizing dashboards based on stakeholder requirements. I have also gained practical experience in data analysis through hands on projects
+Nice to meet you! I graduated from [Bharathiar University](https://b-u.ac.in/) in 2024 with a Bachelors degree in Business Administration and a strong interest in analytics, Business Intelligence and BI consulting. I have industry experience as a Power BI Visualization Analyst [Apprentice](https://github.com/Suvinesh892/Apprenticeship-Experience-) in the product-based retail domain, where I worked on data visualization, dashboard development and standardizing dashboards based on stakeholder requirements. I have also gained practical experience in data analysis through hands on projects
 
 <div align="center">
 
