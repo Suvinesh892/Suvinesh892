@@ -7,16 +7,16 @@ Nice to meet you! I graduated from [Bharathiar University](https://b-u.ac.in/) i
 
 <div align="center">
 
-<img width="48" height="48" alt="Python" src="https://github.com/user-attachments/assets/f358d5d1-066e-41e9-bb55-3ee3775f1a37" />
-<img width="48" height="48" alt="MongoDB" src="https://github.com/user-attachments/assets/e4663ae1-59a5-4d98-86c2-e03c345f3f0c" />
-<img width="48" height="48" alt="MySQL" src="https://github.com/user-attachments/assets/6db7ea5c-d61d-4eb3-9964-f56850a76e2f" />
-<img width="48" height="48" alt="Anaconda" src="https://github.com/user-attachments/assets/431ca07a-703f-4e18-93d0-e497a1e18a9e" />
-<img width="48" height="48" alt="R" src="https://github.com/user-attachments/assets/af071d51-51b9-44b1-865c-1f077a7e69cf" />
+<img width="48" height="48" alt="Python" src="assets/Python.svg" />
+<img width="48" height="48" alt="MongoDB" src="assets/MongoDB.svg" />
+<img width="48" height="48" alt="MySQL" src="assets/MySQL.svg" />
+<img width="48" height="48" alt="Anaconda" src="assets/Anaconda.svg" />
+<img width="48" height="48" alt="R" src="assets/R.svg" />
 
-<img width="48" height="48" alt="Git" src="https://github.com/user-attachments/assets/f2020ad6-1e7e-4326-99a6-a920da3d5da2" />
-<img width="48" height="48" alt="GitHub" src="https://github.com/user-attachments/assets/9ebe6b15-1848-4338-b4eb-d7f8f7e42fb0" />
-<img width="48" height="48" alt="VS Code" src="https://github.com/user-attachments/assets/c52cb60c-f678-4209-9985-2830ef4ec432" />
-<img height="48" alt="Power BI" src="https://github.com/user-attachments/assets/97e9c7a1-f372-44e5-849c-6b95d25d584b" />
+<img width="48" height="48" alt="Git" src="assets/Git.svg" />
+<img width="48" height="48" alt="GitHub" src="assets/GitHub.svg" />
+<img width="48" height="48" alt="VS Code" src="assets/VSCode.svg" />
+<img height="48" alt="Power BI" src="assets/PowerBI.svg" />
 
 </div>
 
