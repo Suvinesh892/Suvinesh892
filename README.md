@@ -16,26 +16,18 @@ During my studies, I honed my ability to work with complex data and developed a 
 
 During my studies, I honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I also gained experience Via relavant **Projects and certifications**, data management, and statistical analysis, which I believe will be valuable assets in my role as a data Analyst.
 
-<img width="256" height="256" alt="MongoDB" src="https://github.com/user-attachments/assets/e4663ae1-59a5-4d98-86c2-e03c345f3f0c" />
-
-<img width="256" height="256" alt="MySQL-Dark" src="https://github.com/user-attachments/assets/6db7ea5c-d61d-4eb3-9964-f56850a76e2f" />
-
-<img width="256" height="256" alt="Python-Dark" src="https://github.com/user-attachments/assets/f358d5d1-066e-41e9-bb55-3ee3775f1a37" />
-
-<img width="256" height="256" alt="VSCode-Dark" src="https://github.com/user-attachments/assets/c52cb60c-f678-4209-9985-2830ef4ec432" />
-<img width="256" height="256" alt="Github-Dark" src="https://github.com/user-attachments/assets/9ebe6b15-1848-4338-b4eb-d7f8f7e42fb0" />
-<img width="256" height="256" alt="Git" src="https://github.com/user-attachments/assets/f2020ad6-1e7e-4326-99a6-a920da3d5da2" />
-<img width="256" height="256" alt="Anaconda-Dark" src="https://github.com/user-attachments/assets/431ca07a-703f-4e18-93d0-e497a1e18a9e" />
-<img width="1200" height="1600" alt="Power-BI" src="https://github.com/user-attachments/assets/97e9c7a1-f372-44e5-849c-6b95d25d584b" />
-<img width="256" height="256" alt="R-Dark (1)" src="https://github.com/user-attachments/assets/af071d51-51b9-44b1-865c-1f077a7e69cf" />
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,bash" />
+<img width="48" height="48" alt="Python" src="https://github.com/user-attachments/assets/f358d5d1-066e-41e9-bb55-3ee3775f1a37" />
+<img width="48" height="48" alt="MongoDB" src="https://github.com/user-attachments/assets/e4663ae1-59a5-4d98-86c2-e03c345f3f0c" />
+<img width="48" height="48" alt="MySQL" src="https://github.com/user-attachments/assets/6db7ea5c-d61d-4eb3-9964-f56850a76e2f" />
+<img width="48" height="48" alt="Anaconda" src="https://github.com/user-attachments/assets/431ca07a-703f-4e18-93d0-e497a1e18a9e" />
+<img width="48" height="48" alt="R" src="https://github.com/user-attachments/assets/af071d51-51b9-44b1-865c-1f077a7e69cf" />
 
-<img src="https://skillicons.dev/icons?i=postgres,azure,docker,github" />
-
-<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,tailwind" />
+<img width="48" height="48" alt="Git" src="https://github.com/user-attachments/assets/f2020ad6-1e7e-4326-99a6-a920da3d5da2" />
+<img width="48" height="48" alt="GitHub" src="https://github.com/user-attachments/assets/9ebe6b15-1848-4338-b4eb-d7f8f7e42fb0" />
+<img width="48" height="48" alt="VS Code" src="https://github.com/user-attachments/assets/c52cb60c-f678-4209-9985-2830ef4ec432" />
+<img height="48" alt="Power BI" src="https://github.com/user-attachments/assets/97e9c7a1-f372-44e5-849c-6b95d25d584b" />
 
 </div>
 
