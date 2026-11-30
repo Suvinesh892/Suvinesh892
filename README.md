@@ -36,11 +36,12 @@ During my studies, I honed my ability to work with complex data and developed a 
 <a href="mailto:msuvinesh7@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=100&color=gradient&section=header&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Data+is+just+a+story+waiting+to+be+told&descSize=20&descAlign=50&descAlignY=60" width="100%"/>
-
-
 </div>
+
+
+
+<img src="https://capsule-render.vercel.app/api?type=blur&height=100&color=gradient&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Data+is+just+a+story+waiting+to+be+told&descSize=20&descAlign=50&descAlignY=60" width="100%"/>
+
+
+
 
