@@ -1,10 +1,7 @@
-# Suvinesh - Data Analyst Portfolio
+# 👋 Hello there! I'm Suvinesh
 
-## About
 
-🙋🏻‍♂️Hi, I'm Suvinesh! With a foundation in **( Business Administration )** and a passion for data, I blend business strategy with analytics to uncover meaningful insights. Holding a **Certified Data Analyst diploma**, I bring strong analytical expertise and technical skills to translate complex patterns into impactful solutions. I'm eager to apply my skills as an entry-level data analyst and continue evolving in this dynamic field
-
-During my studies, I honed my ability to work with complex data and developed a keen eye for identifying patterns and trends. I also gained experience Via relavant **Projects and certifications**, data management, and statistical analysis, which I believe will be valuable assets in my role as a data Analyst.
+Nice to meet you! I have a background in Business Administration and a strong interest in analytics, Business Intelligence and BI consulting. I have industry experience as a Power BI Visualization Analyst [Apprentice](https://github.com/Suvinesh892/Apprenticeship-Experience-) in the product-based retail domain, where I worked on data visualization, dashboard development and standardizing dashboards based on stakeholder requirements. I have also gained practical experience in data analysis through hands on projects
 
 <div align="center">
 
